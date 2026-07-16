@@ -10,7 +10,7 @@
 
 ## Fase 2: fundamentos de Node y Express
 
-- [ ] Explicar scripts, modulos y estructura del backend
+- [x] Explicar scripts, modulos y estructura del backend
 - [x] Crear la ruta `/health`
 - [ ] Introducir middlewares y manejo de errores
 - [ ] Crear el primer mini reto guiado

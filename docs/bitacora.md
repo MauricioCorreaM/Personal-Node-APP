@@ -8,9 +8,14 @@
 - `apps/api/src/index.ts` ahora monta el router dedicado de salud.
 - El frontend ya consulta `/health` para verificar conectividad con la API.
 - Se validaron `typecheck`, `build` y una peticion real a `GET /health`.
+- Se creo `docs/contexto-base.md` como referencia canonica para futuras sesiones.
+- Se creo `docs/prompt-inicio-sesion.md` para reiniciar contexto de trabajo sin depender del chat anterior.
+- Se explico la estructura del monorepo y el rol de los scripts principales.
+- Se valido `typecheck` y tambien respuestas reales de `404` y `400` para JSON invalido.
 
 ### Acuerdo de trabajo
 
+- El asistente tiene la obligacion de actualizar la documentacion necesaria cada vez que avancemos en el proyecto.
 - Cuando una tarea quede bien y lista para cerrar, la documentacion relacionada se actualiza en la misma sesion antes de seguir avanzando.
 
 ### Siguiente foco

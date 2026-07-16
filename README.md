@@ -31,11 +31,19 @@ pnpm run typecheck
 
 Antes de cada nueva sesion, revisa estos archivos:
 
+- `docs/contexto-base.md`
 - `docs/vision.md`
 - `docs/arquitectura.md`
 - `docs/backlog.md`
 - `docs/bitacora.md`
 - `docs/siguiente-paso.md`
+
+## Arranque recomendado
+
+Si abres una sesion nueva con Codex, usa primero:
+
+- `docs/contexto-base.md` como archivo canonico de contexto
+- `docs/prompt-inicio-sesion.md` como prompt reutilizable de arranque
 
 ## Objetivo pedagogico
 
