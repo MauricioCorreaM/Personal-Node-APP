@@ -1,0 +1,14 @@
+{
+  "name": "aprende-node",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev:api": "cross-env CI=true pnpm --filter @aprende-node/api dev",
+    "dev:web": "cross-env CI=true pnpm --filter @aprende-node/web dev",
+    "build": "cross-env CI=true pnpm --filter @aprende-node/shared build && cross-env CI=true pnpm --filter @aprende-node/api build && cross-env CI=true pnpm --filter @aprende-node/web build",
+    "typecheck": "cross-env CI=true pnpm --filter @aprende-node/shared typecheck && cross-env CI=true pnpm --filter @aprende-node/api typecheck && cross-env CI=true pnpm --filter @aprende-node/web typecheck"
+  },
+  "devDependencies": {
+    "cross-env": "10.1.0"
+  }
+}
