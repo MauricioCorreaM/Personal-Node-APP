@@ -17,10 +17,14 @@
 
 - El asistente tiene la obligacion de actualizar la documentacion necesaria cada vez que avancemos en el proyecto.
 - Cuando una tarea quede bien y lista para cerrar, la documentacion relacionada se actualiza en la misma sesion antes de seguir avanzando.
+- La prioridad es que el estudiante aprenda los conceptos y los pueda explicar con sus propias palabras.
+- Salvo pedido explicito del usuario, el asistente no debe hacer cambios de codigo por defecto.
+- El formato esperado sigue siendo `explicacion + reto + revision`, con el asistente actuando como profesor y guia tecnico.
+- Cuando aporte valor, la sesion tambien debe preparar para entrevistas tecnicas: conceptos, decisiones y tradeoffs.
 
 ### Siguiente foco
 
-- Introducir middlewares y manejo de errores en la API.
+- Crear el primer mini reto guiado del backend usando la estructura actual de rutas y middlewares.
 
 ## 2026-07-14
 

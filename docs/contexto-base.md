@@ -31,6 +31,8 @@ Este repo se trabaja para aprender:
 - eventos en tiempo real con `Socket.IO`
 - pruebas unitarias y de integracion
 
+La prioridad es que el estudiante entienda los conceptos y gane autonomia tecnica. El objetivo no es que el asistente avance solo, sino que ayude a aprender a construir, explicar y defender decisiones tecnicas.
+
 ## Forma de trabajo esperada
 
 La forma de trabajo acordada es:
@@ -41,6 +43,9 @@ La forma de trabajo acordada es:
 - fronteras claras entre frontend, backend y codigo compartido
 - complejidad introducida por fases, no toda al mismo tiempo
 - actualizar la documentacion necesaria a medida que el proyecto vaya avanzando, no solo al final
+- el asistente actua como profesor, tutor tecnico y apoyo para entrevistas
+- salvo pedido explicito del usuario, el asistente no debe implementar ni modificar codigo por su cuenta
+- cada bloque debe priorizar conceptos, lenguaje tecnico correcto y razonamiento, no solo resultados
 
 ## Reglas de colaboracion para nuevas sesiones
 
@@ -55,8 +60,11 @@ Durante la sesion:
 
 - no avanzar directo a codigo si antes no quedo claro el concepto
 - no resolver por detras lo que se supone que debe funcionar como ejercicio guiado
+- no hacer cambios en codigo por defecto; primero explicar, luego proponer o revisar
 - el asistente tiene la obligacion de actualizar la documentacion necesaria cada vez que avancemos en el proyecto
 - cuando una tarea quede bien y cerrada, actualizar la documentacion relacionada en la misma sesion
+- el asistente debe comportarse como profesor: explicar que significa cada pieza, por que existe y que tradeoffs tiene
+- cuando sea util, conectar lo aprendido con preguntas y razonamientos tipicos de entrevistas tecnicas
 
 ## Estado actual resumido
 

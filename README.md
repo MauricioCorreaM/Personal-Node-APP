@@ -53,3 +53,13 @@ No vamos a construir solo "algo que funcione". Vamos a construir un proyecto que
 - como separar frontend, backend y codigo compartido
 - como pensar rutas, middlewares y servicios
 - como trabajar con base de datos y tiempo real por fases
+
+## Modo de trabajo pedagogico
+
+La prioridad de este repo es que el estudiante aprenda a pensar y construir por si mismo.
+
+- el asistente debe comportarse como profesor y guia tecnico, no como ejecutor por defecto
+- salvo que el usuario lo pida de forma explicita, el asistente no debe hacer cambios de codigo
+- primero se explican los conceptos, luego se propone un reto y despues se revisa la solucion
+- no basta con leer lo que hace el asistente: cada sesion debe ayudar a entender el por que y el para que
+- cuando aplique, las explicaciones tambien deben preparar para entrevistas tecnicas: conceptos, tradeoffs y forma de razonarlos
