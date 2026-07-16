@@ -26,8 +26,8 @@ export default function DashboardPage() {
             <article className="info-panel">
               <h2>Siguiente hito tecnico</h2>
               <p className="status-line">
-                Crear y entender la primera ruta guiada en Express antes de
-                entrar a autenticacion y base de datos.
+                Profundizar en middlewares y manejo de errores antes de entrar
+                a autenticacion y base de datos.
               </p>
             </article>
           </div>
@@ -41,4 +41,3 @@ export default function DashboardPage() {
     </main>
   );
 }
-

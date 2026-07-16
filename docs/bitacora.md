@@ -1,5 +1,22 @@
 # Bitacora del proyecto
 
+## 2026-07-16
+
+### Avances
+
+- La ruta `GET /health` se separo en el modulo `apps/api/src/routes/health.ts`.
+- `apps/api/src/index.ts` ahora monta el router dedicado de salud.
+- El frontend ya consulta `/health` para verificar conectividad con la API.
+- Se validaron `typecheck`, `build` y una peticion real a `GET /health`.
+
+### Acuerdo de trabajo
+
+- Cuando una tarea quede bien y lista para cerrar, la documentacion relacionada se actualiza en la misma sesion antes de seguir avanzando.
+
+### Siguiente foco
+
+- Introducir middlewares y manejo de errores en la API.
+
 ## 2026-07-14
 
 ### Decisiones tomadas

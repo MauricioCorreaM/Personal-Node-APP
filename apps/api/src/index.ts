@@ -1,5 +1,6 @@
 import cors from "cors";
 import express from "express";
+import healthRoute from "./routes/health.js";
 
 const app = express();
 const port = Number(process.env.PORT ?? 4000);
@@ -13,19 +14,13 @@ app.use(
 );
 app.use(express.json());
 
+app.use(healthRoute);
+
 app.get("/", (_request, response) => {
   response.json({
     project: "aprende-node",
     message: "API base lista para empezar a aprender Express.",
-    nextStep: "Crear la primera ruta guiada y entender middlewares.",
-  });
-});
-
-app.get("/health", (_request, response) => {
-  response.json({
-    status: "ok",
-    message: "La API esta viva.",
-    timestamp: new Date().toISOString(),
+    nextStep: "Introducir middlewares y manejo de errores basicos.",
   });
 });
 

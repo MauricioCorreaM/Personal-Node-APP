@@ -95,4 +95,3 @@ export function ApiStatusCard() {
     </article>
   );
 }
-

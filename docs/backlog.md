@@ -11,14 +11,14 @@
 ## Fase 2: fundamentos de Node y Express
 
 - [ ] Explicar scripts, modulos y estructura del backend
-- [ ] Crear la ruta `/health`
+- [x] Crear la ruta `/health`
 - [ ] Introducir middlewares y manejo de errores
 - [ ] Crear el primer mini reto guiado
 
 ## Fase 3: frontend base
 
-- [ ] Conectar el frontend con la API
-- [ ] Crear layout, landing y dashboard inicial
+- [x] Conectar el frontend con la API
+- [x] Crear layout, landing y dashboard inicial
 - [ ] Explicar flujo de datos cliente-servidor
 
 ## Fase 4: autenticacion
