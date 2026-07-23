@@ -1,6 +1,7 @@
 import cors from "cors";
 import express from "express";
 import healthRoute from "./routes/health.js";
+import echoRoute from "./routes/echo.js";
 
 const app = express();
 const port = Number(process.env.PORT ?? 4000);
@@ -15,6 +16,8 @@ app.use(
 app.use(express.json());
 
 app.use(healthRoute);
+
+app.use(echoRoute);
 
 app.get("/", (_request, response) => {
   response.json({
